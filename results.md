@@ -1,6 +1,6 @@
 # 🌐 Generated Websites
 
-_Last update: 2026-12-03 10:58 UTC_
+_Last update: 2026-12-04 17:42 UTC_
 
 | Επιχείρηση | Live URL | Status |
 |------------|----------|--------|
